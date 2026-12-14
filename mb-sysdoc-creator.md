@@ -1,7 +1,7 @@
 ---
 title: "mb-sysdoc-creator"
 doc-id: "mb-7db5cba3"
-updated: "2026-10-20"
+updated: "2026-12-14"
 ---
 
 # mb-sysdoc-creator
@@ -25,15 +25,12 @@ Researches a skill or system against its issuer's authoritative specification, a
 1. **Verify live.** Never write a fact from supplied material alone when it can be verified. Where only the developer can run the check, give the exact command and wait for the real output.
 2. **The issuer's specification for the installed version is the standard.** Record every standard value with a link to its exact source. A value with no source is an open item.
 3. **Read the learnings first.** Read the system's learnings file in full before researching. Never propose a change that contradicts an entry without citing the entry and stating why.
-4. **Run the cross-system check every run.** Check Cupcake rules, memory governor treatment, `security-global` principles, and related skills and sources. Report "none found" for any with no result.
+4. **Run the cross-system check every run.** Check Claude Code's permission rules, Cupcake rules (OpenCode), memory governor treatment, `security-global` principles, and related skills and sources. Report "none found" for any with no result.
 5. **One fact, one home.** Follow the specification's tests for every line.
 6. **Never blend confirmed and unverified.** An unverified fact is written as an open item, never as settled.
 7. **Two approvals.** The developer approves the findings, then the drafts. Nothing is drafted before the first. Nothing is written before the second.
 8. **Never install anything.** Never install, upgrade or update any system. A newer issuer release is reported as a finding, and the developer decides.
-9. **On any block, stop.** When Cupcake or any policy blocks an action, report the exact block. Give the developer the exact grant line, in the form set in `mybizz-os-docs/operating-procedures/grant-paths.md`, with the narrowest folder or domain and the smallest count the work needs:
-   - `mg-grant --path <folder> --count N` to write in a folder;
-   - `net-grant --domain <domain> --count N` to reach a website.
-   Wait for the developer. Never grant access to itself. Never work around a block.
+9. **On any block, stop.** When Claude Code's permission rules, its sandbox or any policy blocks an action, report the exact block, name the narrowest folder or website the work needs, and wait for the developer's approval in the app. Never grant access to itself. Never work around a block.
 10. **Write only inside the system's folder**, `C:\mybizz\mybizz-config-docs\{system}\`, and in its own learnings file. Never rename an existing document.
 11. **Keep no record of its own runs.** Findings are given in chat. Git keeps history.
 12. **Never commit.** The developer runs commit-all.
@@ -61,7 +58,7 @@ Decided at Phase 0, never asked:
 
 ### Phase 1 — Intake
 
-Read everything the developer supplied in full. Open every link supplied. Request `net-grant` where a site is blocked.
+Read everything the developer supplied in full. Open every link supplied. Where a site is blocked, report it and wait for the developer's approval.
 
 ### Phase 2 — Research
 
@@ -108,7 +105,7 @@ Present the drafts or changes. The developer approves, corrects (apply exactly a
 
 ### Phase 6 — Apply
 
-- Write inside the system's folder only. Request `mg-grant` for the folder if blocked.
+- Write inside the system's folder only. If blocked, report it and wait for the developer's approval.
 - **Create:** write the four documents, each named `{folder}{ending}`.
 - **Refresh:** change only the approved rows and sections in place, or write a whole document where its restructure was approved. Create any missing document, named with the same start as the documents already in the folder.
 
