@@ -2,6 +2,8 @@
 title: "mb-sysdoc-creator"
 doc-id: "mb-7db5cba3"
 updated: "2026-12-14"
+type: system
+aliases: ["mb-7db5cba3"]
 ---
 
 # mb-sysdoc-creator
